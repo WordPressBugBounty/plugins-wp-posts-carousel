@@ -3340,6 +3340,10 @@ msgstr ""
 msgid "Shortcode copied."
 msgstr ""
 
+#: src/admin-v2/components/builder/VisualBuilder.jsx
+msgid "Could not copy the shortcode."
+msgstr ""
+
 #: assets/js/850.db7318f1.js:2
 #: src/admin-v2/components/carousels/CarouselsList.jsx:218
 msgid "Private"

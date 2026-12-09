@@ -2188,7 +2188,11 @@ msgstr ""
 #: assets/js/850.db7318f1.js:2
 #: src/admin-v2/components/carousels/CarouselsList.jsx:199
 msgid "Shortcode copied."
-msgstr ""
+msgstr "Skopiowano shortcode."
+
+#: src/admin-v2/components/builder/VisualBuilder.jsx
+msgid "Could not copy the shortcode."
+msgstr "Nie udało się skopiować shortcode."
 
 #: assets/js/850.db7318f1.js:2
 #: src/admin-v2/components/carousels/CarouselsList.jsx:237

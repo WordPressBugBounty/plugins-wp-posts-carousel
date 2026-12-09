@@ -81,6 +81,20 @@ class WP_Posts_Carousel_Repository {
 		);
 	}
 
+	public static function metadata( array $post ) {
+		$author_id = absint( $post['post_author'] );
+		$editor_id = absint( get_post_meta( $post['ID'], '_edit_last', true ) );
+		$author    = $author_id ? get_userdata( $author_id ) : false;
+		$editor    = $editor_id ? get_userdata( $editor_id ) : false;
+
+		return array(
+			'created_at'       => get_post_meta( $post['ID'], '_wp_posts_carousel_created_at', true ) ?: $post['post_date'],
+			'created_by_name'  => $author ? $author->display_name : '',
+			'modified_at'      => isset( $post['carousel_modified'] ) ? $post['carousel_modified'] : $post['post_modified'],
+			'modified_by_name' => $editor ? $editor->display_name : '',
+		);
+	}
+
 	public static function get_config( $post_id ) {
 		$carousel = self::get( $post_id );
 

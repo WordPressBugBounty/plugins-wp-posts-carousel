@@ -16,6 +16,8 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 class WP_Posts_Carousel_Admin {
 
+	const SUPPORTS_ADMIN_SECTIONS = true;
+
 	/**
 	 * Constructor
 	 */
@@ -102,6 +104,7 @@ class WP_Posts_Carousel_Admin {
 				'features'                 => class_exists( 'WP_Posts_Carousel_Features' ) ? WP_Posts_Carousel_Features::public_data() : array(),
 				'permalinkStructure'       => get_option( 'permalink_structure' ),
 				'nonce'                    => wp_create_nonce( 'wp_rest' ),
+				'adminSections'            => (array) apply_filters( 'wp_posts_carousel_admin_sections', array() ),
 				'canManageSettings'        => current_user_can( 'manage_wp_posts_carousel_options' ),
 				'isPro'                    => (bool) apply_filters( 'wp_posts_carousel_is_pro', false ),
 				'license'                  => apply_filters(
