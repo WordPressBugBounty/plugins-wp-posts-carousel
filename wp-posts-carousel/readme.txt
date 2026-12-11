@@ -4,115 +4,74 @@ Tags: carousel, slider, posts, gutenberg, custom post types
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.3.0
+Stable tag: 2.3.1
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Create carousels for posts, pages and custom post types. Preview slides in the editor and add them with a Gutenberg block or shortcode.
+Build reusable carousels for posts, pages and products. Choose your slides in a visual editor and publish with a Gutenberg block or shortcode.
 
 == Description ==
 
-Show recent articles on your homepage or bring selected guides together on a landing page. With **CCI Posts Carousel All In One**, you choose what appears, preview the cards and save the carousel for reuse. Add it to a WordPress page with a Gutenberg block or shortcode. When you edit the saved carousel, every page that uses it shows the updated version.
+Show your latest articles on the homepage, keep important guides together or add a row of product links. With **CCI Posts Carousel All In One**, you choose the slides, preview the layout and place the saved carousel with a Gutenberg block or shortcode. Edit it once and every page that uses it updates.
 
-[See the two-row example](https://wordpress-demo.coolcatideas.com/cci-free-two-row-example/) | [Browse live demos](https://wordpress-demo.coolcatideas.com/) | [Read the setup guide](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.3.0/)
+[See a two-row carousel](https://wordpress-demo.coolcatideas.com/cci-free-two-row-example/) | [Create your first carousel](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.3.0/getting-started/)
 
-= Build a two-row post carousel in Gutenberg =
+= What you can do with Free =
 
-1. On the plugin dashboard, click **New carousel** and select the articles you want to show.
-2. Open **General > Rows**, choose **Two rows** and set **Rows on phones** to **One row**. Check the desktop and phone previews, then save the carousel.
-3. In the WordPress block editor, add **CCI Posts Carousel All In One**, select the saved carousel and publish your page.
+* **Keep important posts in view.** Pin selected posts or manual slides first and automatically fill the remaining spaces from matching categories and tags.
+* **Build a collection by hand.** Arrange posts, pages or custom post types in your own order and add image slides that link anywhere. WooCommerce products can appear as linked cards.
+* **Fit the carousel to the page.** Choose a card template, adjust columns for each screen size and use one or two rows. A two-row carousel can switch to one row on phones.
+* **Help readers narrow down the selection.** Add category or tag filters above the carousel. If you use [WordPress Popular Posts](https://wordpress.org/plugins/wordpress-popular-posts/), you can order slides by popularity.
 
-The visual editor, Gutenberg block and two-row layout are included in this plugin. The [two-row guide](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.3.0/two-row-carousels/) shows how to set columns and spacing.
+= What you can do with Pro =
 
-= Choose what your visitors can browse =
+* **Let shoppers buy from a carousel.** Bring bestsellers or top-rated products to the front of a WooCommerce carousel. Shoppers see current prices and sale badges and can add eligible in-stock products to their cart.
+* **Turn an inspiration photo into a shopping guide.** Place points on a desk lamp, phone stand or other products in your photo. Selecting a point brings up the matching WooCommerce card so shoppers can find the item they saw.
+* **Let shoppers browse two collections in one place.** Show new arrivals and bestsellers in two rows that move in opposite directions. Visitors can browse either row independently. With Connected carousels, choosing a scene shows the product collection you assigned to it.
+* **Put tutorials and product demos in a playlist.** Video Showcase keeps the player and playlist together so visitors can choose what to watch next.
+* **Reuse a saved carousel in Elementor.** Pick it from the carousel widget when building a page. An edit to the saved carousel updates each page that uses it.
+* **See which carousels get attention.** Enable engagement tracking to see views and slide-link clicks for each carousel. Use the reports to compare how visitors respond to two featured collections.
 
-* **Keep recent posts in view.** Select post types, categories and tags. Pin key posts or custom slides first and let matching posts fill the remaining places without duplicates.
-* **Build a hand-picked collection.** Select posts or pages individually and drag them into order. Add your own image slides for featured links.
-* **Fit the carousel to the page.** Choose Default, Light or Simple. Set responsive columns, arrows and autoplay, and preview your changes with Owl Carousel or Swiper.
-* **Add context to cards.** Choose titles and excerpts, use ACF or post meta for card fields, and optionally show a second image on mouse hover. Touch screens keep the primary image.
-* **Help readers find more content.** Add category or tag filters above the carousel. Use popular post ordering if [WordPress Popular Posts](https://wordpress.org/plugins/wordpress-popular-posts/) is installed.
-
-The base plugin can show WooCommerce products as linked content cards.
-
-= Preview CCI Posts Carousel All In One Pro =
-
-Pro is currently in preview. See how shoppers can browse bestsellers or top-rated products with current WooCommerce prices, sale labels, ratings and Add to cart buttons. **Commerce Luxe** gives featured products their own layout, while **Story Commerce** lets you present products across a sequence of slides.
-
-**Video Showcase** pairs a video with a playlist. Pro also adds an Elementor widget for saved carousels, reports on carousel views and clicks, autoplay progress indicators and tools for copying carousels between licensed WordPress Multisite sites. These features are included in one separate Pro plugin.
-
-[Try Commerce Luxe](https://wordpress-demo.coolcatideas.com/cci-posts-carousel-demo/#wpc-demo-carousel-commerce-luxe-products) | [See Video Showcase](https://wordpress-demo.coolcatideas.com/cci-posts-carousel-demo/#wpc-demo-carousel-pro-video-showcase) | [Get notified when Pro goes on sale](https://coolcatideas.com/products/cci-posts-carousel-all-in-one/#configurator)
+[See a WooCommerce carousel in action](https://wordpress-demo.coolcatideas.com/cci-posts-carousel-demo/#wpc-demo-carousel-commerce-luxe-products) | [Compare Free and Pro](https://coolcatideas.com/products/cci-posts-carousel-all-in-one/#comparison-table)
 
 = Optional extensions =
 
-[Aurora Cards](https://coolcatideas.com/products/cci-posts-carousel-aurora-cards/) adds a card template, and [Related Content](https://coolcatideas.com/products/cci-posts-carousel-related-content/) adds a source for related posts or products. Screenshots below identify examples that use Pro or an extension.
+[Aurora Cards](https://coolcatideas.com/products/cci-posts-carousel-aurora-cards/) adds a card style. [Related Content](https://coolcatideas.com/products/cci-posts-carousel-related-content/) adds a source for related posts or products. Both are available separately at no cost.
 
-= Support and developer documentation =
+= Support =
 
-[Ask a question in the WordPress support forum](https://wordpress.org/support/plugin/wp-posts-carousel/) or [report an issue on GitHub](https://github.com/cool-cat-ideas/cci-posts-carousel-all-in-one/issues). Include what you tried and your WordPress and plugin versions. Keep license keys and account details private.
-
-The [developer guide](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.3.0/) explains the hooks and filters for extending queries, templates and integrations. For help with a specific setup, [contact Cool Cat Ideas](https://coolcatideas.com/contact/).
+[Ask a question in the WordPress support forum](https://wordpress.org/support/plugin/wp-posts-carousel/) or [report a bug on GitHub](https://github.com/cool-cat-ideas/cci-posts-carousel-all-in-one/issues). Include what you tried and your WordPress and plugin versions. Keep licence keys and account details private.
 
 == Installation ==
 
-Requires WordPress 6.2 or later and PHP 7.4 or later.
-
 1. In **Plugins > Add New**, search for **CCI Posts Carousel All In One**, install it and activate it. If you downloaded the ZIP, choose **Upload Plugin**.
-2. Open the plugin dashboard and click **New carousel**. Choose the content and a template, check the preview and save.
+2. Open the plugin dashboard and click **New carousel**. Choose the content and a template, check the preview, set the carousel to **Published** and save.
 3. Add the **CCI Posts Carousel All In One** block to your page and select the carousel. You can also paste its shortcode into a Shortcode block.
 4. Preview the page on desktop and mobile, then publish it.
 
-For a walkthrough, see the [getting started guide](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.3.0/).
+For a walkthrough, see the [getting started guide](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.3.0/getting-started/).
 
 == Frequently Asked Questions ==
 
-= Can a slide show another image on hover? =
+= Can I use two rows on desktop and one on phones? =
 
-Yes, in the base plugin. Open **Design > Second image on hover**, enable **Show a second image on hover** and choose the content, WooCommerce gallery or manual source. The featured image stays primary. To override a slide, use Hover image URL in the slide editor. Paste an image URL or click Choose from media library. Save and check the page with a mouse. The second image loads on demand; touch screens and missing or failed images keep the primary image. This option is off by default.
-
+Yes. Open **General > Rows**, select **Two rows** and set **Rows on phones** to **One row**. Both rows share the same controls. Use the editor preview to check the layout before publishing. See the [two-row guide](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.3.0/two-row-carousels/) for columns and spacing.
 
 = Can I keep selected slides first and update the rest automatically? =
 
-Yes. Open Query > Content selection and choose Pinned slides + automatic fill. Set the post types, categories, ordering and Posts limit. Click the pin button on a preview card, then drag pinned cards into your preferred order. Save the carousel. With two pins and a limit of six, up to four matching posts follow the pins without repeating them. This option is included in the base plugin. Remove a pin to let that post return to automatic results when it matches the query.
+In **Query > Content selection**, choose **Pinned slides + automatic fill**. Pin and arrange the slides you want first. For example, with two pins and a limit of six, up to four matching posts follow them. Pinned posts never repeat in the automatic selection.
 
-= How do I update the plugin? =
+= Can a slide show a second image on hover? =
 
-Install the current package over the installed plugin and check existing carousels after clearing the site cache. For upgrades from a previous package name or from 1.x, follow the [installation and upgrade guide](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.3.0/installation/).
+Yes. In **Design > Second image on hover**, choose a source such as the WooCommerce gallery or your own image. The featured image appears first, and touch screens keep it. This option is off by default.
 
-= Why did my carousels stop working after upgrading from 1.x to 2.x? =
+= What happens to my carousels when I update? =
 
-Version 2.x is a rewrite of the plugin, including the carousel data model, editor, widgets and shortcode configuration. Settings from 1.x are not automatically converted. Open CCI Posts Carousel All In One > Dashboard, click New carousel, recreate each carousel, then save and publish it. Replace every old shortcode and select the new carousel in the current block or widget wherever it was displayed. Creating a replacement alone does not reconnect those placements. Clear cache after saving and check the published pages on desktop and mobile. The [upgrade guide](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.0.x/upgrading-from-1.x/) includes the steps and a screenshot of the new dashboard.
-
-= Can I reuse the same carousel on several pages? =
-
-Yes. Select the same saved carousel in the Gutenberg block or reuse its shortcode. Changes to that carousel apply everywhere it is used.
-
-= Can I choose how the carousel looks on mobile? =
-
-Yes. Use responsive settings to adjust the layout for different screen widths and check the result in the editor preview.
-
-= Does it work if my theme already loads Owl Carousel or Swiper? =
-
-Yes. Compatibility settings can disable bundled Owl assets, use a global Swiper instance and show warnings when another Owl/Swiper asset is detected.
-
-= Is Pro required? =
-
-No. The base plugin creates and renders content carousels, including linked cards for the WooCommerce `product` post type. Pro is needed for current store data, buying actions and the other paid tools listed above.
-
-= Can templates and integrations be installed as add-ons? =
-
-Other no-cost plugins can add templates or content sources. The paid WPC tools are already part of the single Pro plugin and are not bought as separate packages.
-
-= Does the WordPress Popular Posts integration require another CCI add-on? =
-
-No. The integration is built into the base plugin. Activate WordPress Popular Posts, then choose one of its ordering options in the carousel editor.
-
-= Can developers change queries and output? =
-
-Yes. The [developer documentation](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.3.0/) describes supported actions and filters for queries, templates and integrations.
+Updates within 2.x keep your saved carousels. If you are upgrading from 1.x, recreate the carousels and replace the old blocks, widgets or shortcodes wherever you placed them. Follow the [1.x upgrade guide](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.3.0/upgrading-from-1.x/) before updating.
 
 = Why is my carousel empty? =
 
-Check that the selected content is published, the chosen categories or tags contain matching items, and the item limit is greater than zero.
+Check that the carousel is published, the content is published and matches your filters, and the item limit is above zero. See the [troubleshooting guide](https://coolcatideas.com/docs/cci-posts-carousel-all-in-one/2.3.0/troubleshooting/) for empty carousels and conflicts with a theme or another plugin.
 
 == Screenshots ==
 
@@ -138,29 +97,27 @@ Check that the selected content is published, the chosen categories or tags cont
 20. Set a second image for a manual slide by pasting its URL or choosing it from the media library.
 21. Sort the full carousel collection, copy shortcodes and check updates and editors in separate columns (shown with Pro active).
 22. Check when a carousel was created and updated, see who edited it and copy its shortcode from the Information tab (shown with Pro active).
-23. Pro preview: place clickable points on a photo to open WooCommerce product cards.
+23. Link points on a photo to WooCommerce products with the Photo with products editor in Pro.
 
 == External services ==
 
-= Product news and catalog =
+= Product news and catalogue =
 
-The plugin admin fetches news, templates and integrations from [Cool Cat Ideas](https://coolcatideas.com/) when its cached catalog needs refreshing. Requests include the product identifier, language and news limit. The service receives the server IP; catalog image hosts receive the browser IP and request headers. Feed requests do not add the site URL or WordPress version. Your saved carousels keep working if the service is unavailable. [Privacy policy](https://coolcatideas.com/privacy-policy/) | [Store terms](https://coolcatideas.com/terms-and-conditions/).
+The plugin dashboard requests news, templates and integrations from [Cool Cat Ideas](https://coolcatideas.com/) when its cached catalogue needs to refresh. The service receives the server IP address, product identifier, language and news limit. These requests omit the site URL and WordPress version. Catalogue image hosts receive the browser's IP address and request headers. Saved carousels keep working if the catalogue is unavailable. [Privacy policy](https://coolcatideas.com/privacy-policy/) | [Store terms](https://coolcatideas.com/terms-and-conditions/).
 
 = Optional feedback =
 
-Only when you accept the review consent and click **Save feedback**, the plugin sends your rating and comment to Cool Cat Ideas for moderation. The submission includes product and site context (versions, platform, website URL, language, environment and Pro status), the admin section, time, review-page preferences, consent details and a duplicate-prevention hash. [Privacy policy](https://coolcatideas.com/privacy-policy/).
+When you give consent and click **Save feedback**, Cool Cat Ideas receives your rating and comment for moderation. The submission includes your site URL, language, environment, platform and plugin versions, Pro status, the admin section, time, review page preferences, consent details and a hash to prevent duplicate submissions. [Privacy policy](https://coolcatideas.com/privacy-policy/).
 
-= Optional icon CDN =
+= Icon files =
 
-Icons are local by default. Choosing **CDN** in compatibility settings loads Font Awesome from BootstrapCDN or Tabler Icons from jsDelivr. These hosts receive the browser IP and request headers, potentially including the referrer. [CDN service](https://www.jsdelivr.com/) | [Privacy policy](https://www.jsdelivr.com/terms/privacy-policy) | [Terms of use](https://www.jsdelivr.com/terms/terms-of-use).
-
-== Source code ==
-
-[Plugin source](https://github.com/cool-cat-ideas/cci-posts-carousel-all-in-one) | [Build instructions](https://github.com/cool-cat-ideas/cci-posts-carousel-all-in-one/blob/main/docs/building-from-source.md) | [CCI Admin UI source (v1.0.0)](https://github.com/cool-cat-ideas/cci-admin-ui/tree/v1.0.0)
-
-The plugin includes compiled JavaScript and CSS. The repositories above contain the readable sources and build tools; the product lockfile pins the shared UI packages.
+Icons load from the plugin by default. If you choose **CDN** in compatibility settings, browsers request Font Awesome from [BootstrapCDN](https://www.bootstrapcdn.com/) or Tabler Icons from [jsDelivr](https://www.jsdelivr.com/). The CDN receives the browser's IP address and request headers, which may include the referring page. [Privacy policy](https://www.jsdelivr.com/terms/privacy-policy) | [Terms of use](https://www.jsdelivr.com/terms/terms-of-use).
 
 == Changelog ==
+
+= 2.3.1 =
+
+* Fixed a cross-site request forgery (CSRF) vulnerability in the carousel editor. Thank you to Santh and [Patchstack](https://patchstack.com/) for reporting it.
 
 = 2.3.0 =
 
@@ -262,6 +219,9 @@ The plugin includes compiled JavaScript and CSS. The repositories above contain 
 * Added Pro-ready feature and license gating hooks.
 
 == Upgrade Notice ==
+
+= 2.3.1 =
+Install this security update to protect the carousel editor against cross-site request forgery.
 
 = 2.2.1 =
 Tested with WordPress 7.1.4. See the changelog for content selection, search and ordering fixes.
